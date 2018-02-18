@@ -43,6 +43,8 @@ Should be fairly easy with `io` module.
 ## mdns
 ## mqtt
 ## net
+- https://github.com/diegonehab/luasocket
+
 * net.createConnection()	Creates a client.
 * net.createServer()	Creates a server.
 * net.createUDPSocket()	Creates an UDP socket.
