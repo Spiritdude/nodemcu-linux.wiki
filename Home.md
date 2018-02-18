@@ -194,5 +194,5 @@ and a few from ESP8266 wifi API:
 
 # How To Implement
 
-Many constraints fall away, so suitable existing packages can be used to achieve this goal.
+Many constraints as compared to NodeMCU/ESP8266 or NodeMCU/ESP32 fall away, so suitable existing packages can be used to achieve this goal.
 - http://luajit.org/ext_ffi.html
