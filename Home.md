@@ -18,6 +18,7 @@ Following modules are aimed to implement NodeMCU for a Linux platform (based on 
 ## encoder
 ## enduser setup
 ## file
+Should be fairly easy with `io` module.
 ## gdbstub
 ## gpio
 - https://github.com/vsergeev/lua-periphery
