@@ -25,6 +25,12 @@ Since Lua 5.3 it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
 ## bmp085
 ## coap
 ## cron
+* `cron.schedule()`	Creates a new schedule entry.
+* `cron.reset()`	Removes all scheduled entries.
+* `cron.entry:handler()`	Sets a new handler for entry.
+* `cron.entry:schedule()`	Sets a new schedule mask.
+* `cron.entry:unschedule()`	Disables schedule.
+
 ## crypto
 ## dht
 ## ds18b20
