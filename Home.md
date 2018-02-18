@@ -6,7 +6,7 @@ NodeMCU/Linux aims to target following hardware running a Debian-based Linux:
 - NanoPi Nano, etc (Armbian)
 
 # Modules
-Following modules are aimed to implement NodeMCU for a Linux platform based on NodeMCU/ESP8266 module API.
+Following modules are aimed to implement **NodeMCU for a Linux** platform based on **NodeMCU/ESP8266 module API**:
 
 
 
