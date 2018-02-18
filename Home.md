@@ -10,7 +10,6 @@ Following modules are aimed to implement for a Linux platform (based on NodeMCU/
 ## bit
 ## bme280
 ## bmp085
-## cjson
 ## coap
 ## cron
 ## crypto
