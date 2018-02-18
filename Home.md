@@ -20,6 +20,7 @@ Following modules are aimed to implement **NodeMCU for the Linux platform** base
 ## am2320
 ## apa102
 ## bit
+Since Lua 5.3 it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
 ## bme280
 ## bmp085
 ## coap
