@@ -159,6 +159,28 @@ Using https://github.com/iryont/lua-struct / https://luarocks.org/modules/iryont
 ## websocket
 - https://github.com/lipp/lua-websockets
 ## wifi
+Simplified `wifi` using ESP32 API:
+* `wifi.getchannel()`	Gets the current WiFi channel.
+* `wifi.getmode()`	Gets WiFi operation mode.
+* `wifi.mode()`	Configures the WiFi mode to use.
+* `wifi.start()`	Starts the WiFi interface(s).
+* `wifi.stop()`	Shuts down the WiFi interface(s).
+* `wifi.sta.config()`	Sets the WiFi station configuration.
+* `wifi.sta.connect()`	Connects to the configured AP in station mode.
+* `wifi.sta.disconnect()`	Disconnects from AP in station mode.
+* `wifi.sta.on()`	Registers callbacks for WiFi station status events.
+* `wifi.sta.getmac()`	Gets MAC address in station mode.
+* `wifi.sta.scan()`	Scan for available networks.
+* `wifi.ap.config()`	Configures the AP.
+* `wifi.ap.on()`	Registers callbacks for WiFi AP events.
+* `wifi.ap.getmac()`	Gets MAC address in access point mode.
+
+and a few from ESP8266 wifi API:
+- `wifi.sta.gethostname()`
+- `wifi.sta.sethostname()`
+- `wifi.sta.status()`
+- `wifi.sta.getmac()`
+
 ## wps
 ## ws2801
 ## ws2812
