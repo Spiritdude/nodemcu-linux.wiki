@@ -1,6 +1,6 @@
 Welcome to the NodeMCU/Linux wiki!
 
-Following modules are aimed to implement for a Linux platform (based on NodeMCU/ESP8266):
+Following modules are aimed to implement NodeMCU for a Linux platform (based on NodeMCU/ESP8266 module API):
 
 ## adc
 ## ads1115
@@ -20,12 +20,14 @@ Following modules are aimed to implement for a Linux platform (based on NodeMCU/
 ## file
 ## gdbstub
 ## gpio
-- https://github.com/Tieske/rpi-gpio might be a good start, assumes Raspberry Pi 
+- https://github.com/vsergeev/lua-periphery
+- https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
 ## hdc1080
 ## hmc5883l
 ## http
 ## hx711
 ## i2c
+- https://github.com/vsergeev/lua-periphery
 ## l3g4200d
 ## mcp4725
 ## mdns
@@ -42,23 +44,28 @@ Following modules are aimed to implement for a Linux platform (based on NodeMCU/
 ## rtcfifo
 ## rtcmem
 ## rtctime
+- Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/rtctime.lua
 ## si7021
 ## sigma delta
 ## sjson
 ## sntp
 ## somfy
 ## spi
+- https://github.com/vsergeev/lua-periphery
 ## struct
 ## switec
 ## tcs34725
 ## tls
 ## tm1829
 ## tmr
+
 ## tsl2561
 ## u8g
 ## uart
+- https://github.com/vsergeev/lua-periphery
 ## ucg
 ## websocket
+- https://github.com/lipp/lua-websockets
 ## wifi
 ## wps
 ## ws2801
