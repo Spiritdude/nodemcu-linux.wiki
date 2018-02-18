@@ -63,6 +63,7 @@ Should be fairly easy with `io` module.
 
 ## tsl2561
 ## u8g
+## u8g2
 ## uart
 - https://github.com/vsergeev/lua-periphery
 ## ucg
