@@ -48,7 +48,7 @@ Should be fairly easy with `io` module.
 ## mdns
 ## mqtt
 ## net
-- https://github.com/diegonehab/luasocket
+Using https://github.com/diegonehab/luasocket
 
 * `net.createConnection()`	Creates a client.
 * `net.createServer()`	Creates a server.
@@ -123,6 +123,9 @@ Central module
 ## spi
 - https://github.com/vsergeev/lua-periphery
 ## struct
+Using https://github.com/iryont/lua-struct
+- `struct.pack()`
+- `struct.unpack()`
 ## switec
 ## tcs34725
 ## tls
