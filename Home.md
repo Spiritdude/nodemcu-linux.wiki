@@ -6,8 +6,7 @@
 - NanoPi Nano, etc (Armbian)
 
 # Modules
-Following modules are aimed to implement **NodeMCU for the Linux platform** based on **NodeMCU/ESP8266 module API**:
-
+Following modules are aimed to implement **NodeMCU for the Linux platform** mainly based on **NodeMCU/ESP8266 module API**:
 
 
 ## adc
@@ -193,4 +192,7 @@ and a few from ESP8266 wifi API:
 ## ws2812
 ## xpt2046
 
+# How To Implement
 
+Many constraints fall away, so suitable existing packages can be used to achieve this goal.
+- http://luajit.org/ext_ffi.html
