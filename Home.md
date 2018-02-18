@@ -26,6 +26,7 @@ Should be fairly easy with `io` module.
 ## hdc1080
 ## hmc5883l
 ## http
+- partial Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/http.lua (depends on `net` module)
 ## hx711
 ## i2c
 - https://github.com/vsergeev/lua-periphery
