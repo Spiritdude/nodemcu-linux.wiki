@@ -62,6 +62,7 @@ Using
 - https://github.com/diegonehab/luasocket
 - https://github.com/ignacio/luanode
 
+implementing:
 * `net.createConnection()`	Creates a client.
 * `net.createServer()`	Creates a server.
 * `net.createUDPSocket()`	Creates an UDP socket.
