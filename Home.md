@@ -122,6 +122,7 @@ Central module
 ## si7021
 ## sigma delta
 ## sjson
+Likely https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c can be used
 ## sntp
 * `sntp.sync()`	Attempts to obtain time synchronization.
 * `sntp.setoffset()`	Sets the offset between the rtc clock and the NTP time.
