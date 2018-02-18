@@ -1,10 +1,11 @@
-Welcome to the NodeMCU/Linux wiki!
+# Introduction
 
 NodeMCU/Linux aims to target following hardware running a Debian-based Linux:
 - Raspberry Pi 3, Raspberry Pi Zero (Raspbian)
 - Orange Pi Zero, Lite, etc (Armbian)
 - NanoPi Nano, etc (Armbian)
 
+# Modules
 Following modules are aimed to implement NodeMCU for a Linux platform based on NodeMCU/ESP8266 module API.
 
 
