@@ -7,8 +7,8 @@
 
 # How To Implement
 
-Many constraints, as compared to NodeMCU/ESP8266 or NodeMCU/ESP32, fall away thereby suitable existing packages can be used to achieve this goal.
-- http://luajit.org/ext_ffi.html
+- LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information)
+- ...
 
 # Modules
 Following modules are aimed to implement **NodeMCU for the Linux platform** mainly based on **NodeMCU/ESP8266 module API**:
