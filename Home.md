@@ -11,6 +11,10 @@ Following modules are aimed to implement **NodeMCU for the Linux platform** base
 
 
 ## adc
+* adc.force_init_mode()	Checks and if necessary reconfigures the ADC mode setting in the ESP init data block.
+* adc.read()	Samples the ADC.
+* adc.readvdd33()	Reads the system voltage.
+
 ## ads1115
 ## adxl345
 ## am2320
