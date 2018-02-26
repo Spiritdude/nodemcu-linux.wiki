@@ -29,7 +29,7 @@ Functions (Todo):
 ## am2320
 ## apa102
 ## bit
-**State: fully implemented**
+**State: built-in**
 
 Notes:
 - Lua 5.1: using bitop module
@@ -70,6 +70,9 @@ Notes:
 - partial Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/http.lua (depends on `net` module)
 ## hx711
 ## i2c
+**State: basic incomplete and untested skeleton**
+
+Notes:
 - https://github.com/vsergeev/lua-periphery
 ## l3g4200d
 ## math
