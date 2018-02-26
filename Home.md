@@ -8,6 +8,7 @@
 # How To Implement
 
 - LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information)
+- using Lua 5.1 and luaffifb module https://github.com/facebookarchive/luaffifb
 - ...
 
 # Modules
@@ -24,7 +25,9 @@ Following modules are aimed to implement **NodeMCU for the Linux platform** main
 ## am2320
 ## apa102
 ## bit
-Since Lua 5.3 it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
+- Lua 5.1: using bitop module
+- Lua 5.3 it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
+
 ## bme280
 ## bmp085
 ## coap
@@ -41,7 +44,8 @@ Since Lua 5.3 it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
 ## encoder
 ## enduser setup
 ## file
-Should be fairly easy with `io` module.
+State: most functionality implemented with `io` module, vastly untested
+
 ## gdbstub
 ## gpio
 - https://github.com/vsergeev/lua-periphery
@@ -92,7 +96,8 @@ implementing:
 * `net.dns.resolve()`	Resolve a hostname to an IP address.
 * `net.dns.setdnsserver()`	Sets the IP of the DNS server used to resolve hostnames.
 ## node
-Central module
+State: partially implemented, but untested 
+
 * `node.bootreason()`	Returns the boot reason and extended reset info.
 * `node.chipid()`	Returns the ESP chip ID.
 * `node.compile()`	Compiles a Lua text file into Lua bytecode, and saves it as .
@@ -123,6 +128,8 @@ Central module
 ## rtcfifo
 ## rtcmem
 ## rtctime
+State: fully implemented, but untested
+
 - Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/rtctime.lua
 ## si7021
 ## sigma delta
@@ -146,6 +153,8 @@ Using https://github.com/iryont/lua-struct / https://luarocks.org/modules/iryont
 ## tls
 ## tm1829
 ## tmr
+State: only `tmr.now()` and `tmr.time()` implemented, new `tmr.uptime()` added
+
 * `tmr.alarm()`	This is a convenience function combining tmr.
 * `tmr.create()`	Creates a dynamic timer object.
 * `tmr.delay()`	Busyloops the processor for a specified number of microseconds.
