@@ -25,7 +25,7 @@ Following modules are aimed to implement **NodeMCU/Linux** mainly based on **Nod
 ## am2320
 ## apa102
 ## bit
-State: fully implemented
+**State: fully implemented**
 - Lua 5.1: using bitop module
 - Lua 5.3: it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
 
@@ -45,7 +45,7 @@ State: fully implemented
 ## encoder
 ## enduser setup
 ## file
-State: most functionality implemented with `io` module, vastly untested
+**State: most functionality implemented** with `io` module, vastly untested
 
 ## gdbstub
 ## gpio
@@ -55,14 +55,14 @@ State: partially implemented but entirely untested
 ## hdc1080
 ## hmc5883l
 ## http
-State: partial implemented (only `http.get`)
+**State: partial implemented** (only `http.get`)
 - partial Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/http.lua (depends on `net` module)
 ## hx711
 ## i2c
 - https://github.com/vsergeev/lua-periphery
 ## l3g4200d
 ## math
-Status: built-in
+**Status: built-in**
 - ESP8266: not available
 - ESP32: experimentally available
 - Linux: built-in
@@ -105,7 +105,7 @@ implementing:
 * `net.dns.resolve()`	Resolve a hostname to an IP address.
 * `net.dns.setdnsserver()`	Sets the IP of the DNS server used to resolve hostnames.
 ## node
-State: partially implemented, but untested 
+**State: partially implemented**, but untested 
 
 * `node.bootreason()`	Returns the boot reason and extended reset info.
 * `node.chipid()`	Returns the ESP chip ID.
@@ -137,7 +137,7 @@ State: partially implemented, but untested
 ## rtcfifo
 ## rtcmem
 ## rtctime
-State: fully implemented, but untested
+**State: fully implemented**, but untested
 
 - Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/rtctime.lua
 ## si7021
@@ -154,7 +154,7 @@ Either use https://github.com/rxi/json.lua or https://github.com/nodemcu/nodemcu
 ## spi
 - https://github.com/vsergeev/lua-periphery
 ## struct
-State: built-in
+**State: built-in**
 Using https://github.com/iryont/lua-struct / **https://luarocks.org/modules/iryont/lua-struct**
 - `struct.pack()`
 - `struct.unpack()`
@@ -163,7 +163,7 @@ Using https://github.com/iryont/lua-struct / **https://luarocks.org/modules/iryo
 ## tls
 ## tm1829
 ## tmr
-State: only `tmr.now()` and `tmr.time()` implemented, new `tmr.uptime()` added
+**State: only `tmr.now()` and `tmr.time()` implemented, new `tmr.uptime()` added**, all tmr.create():xyz not yet implemented
 
 * `tmr.alarm()`	This is a convenience function combining tmr.
 * `tmr.create()`	Creates a dynamic timer object.
