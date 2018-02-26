@@ -6,14 +6,14 @@
 - NanoPi Nano, etc (Armbian)
 
 # How To Implement
-
-- LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information)
-- using Lua 5.1 and luaffifb module https://github.com/facebookarchive/luaffifb
+- majority of the modules are meant to be implemented with Lua itself and external modules via `luarocks`
+- if hardware-near implementation is needed:
+  - Lua 5.1 and luaffifb module https://github.com/facebookarchive/luaffifb
+  - LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information)
 - ...
 
 # Modules
-Following modules are aimed to implement **NodeMCU for the Linux platform** mainly based on **NodeMCU/ESP8266 module API**:
-
+Following modules are aimed to implement **NodeMCU/Linux** mainly based on **NodeMCU/ESP8266 module API**:
 
 ## adc
 * `adc.force_init_mode()`	Checks and if necessary reconfigures the ADC mode setting in the ESP init data block.
@@ -25,8 +25,9 @@ Following modules are aimed to implement **NodeMCU for the Linux platform** main
 ## am2320
 ## apa102
 ## bit
+State: fully implemented
 - Lua 5.1: using bitop module
-- Lua 5.3 it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
+- Lua 5.3: it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
 
 ## bme280
 ## bmp085
@@ -48,11 +49,13 @@ State: most functionality implemented with `io` module, vastly untested
 
 ## gdbstub
 ## gpio
+State: partially implemented but entirely untested
 - https://github.com/vsergeev/lua-periphery
 - https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
 ## hdc1080
 ## hmc5883l
 ## http
+State: partial implemented (only `http.get`)
 - partial Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/http.lua (depends on `net` module)
 ## hx711
 ## i2c
@@ -145,7 +148,8 @@ Either use https://github.com/rxi/json.lua or https://github.com/nodemcu/nodemcu
 ## spi
 - https://github.com/vsergeev/lua-periphery
 ## struct
-Using https://github.com/iryont/lua-struct / https://luarocks.org/modules/iryont/lua-struct
+State: built-in
+Using https://github.com/iryont/lua-struct / **https://luarocks.org/modules/iryont/lua-struct**
 - `struct.pack()`
 - `struct.unpack()`
 ## switec
