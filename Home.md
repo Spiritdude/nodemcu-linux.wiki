@@ -1,21 +1,25 @@
 # Introduction
 
 **NodeMCU/Linux** aims to target following hardware running a Debian-based Linux:
-- Raspberry Pi 3, Raspberry Pi Zero (Raspbian)
-- Orange Pi Zero, Lite, etc (Armbian)
-- NanoPi Nano, etc (Armbian)
+- **Raspberry Pi 3, Raspberry Pi Zero** (Raspbian)
+- **Orange Pi Zero, Lite**, etc (Armbian)
+- **NanoPi Nano**, etc (Armbian)
+
+detailed list of supported devices will be published as soon `gpio` and `i2c` modules are more complete and tested.
 
 # How To Implement
 - majority of the modules are meant to be implemented with Lua itself and external modules via `luarocks`
 - if hardware-near implementation is needed:
   - Lua 5.1 and luaffifb module https://github.com/facebookarchive/luaffifb
-  - LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information)
+  - LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information) NOTE: currently `luajit` is disregarded, but `lua5.1` is used
 - ...
 
 # Modules
 Following modules are aimed to implement **NodeMCU/Linux** mainly based on **NodeMCU/ESP8266 module API**:
 
 ## adc
+
+Functions (Todo):
 * `adc.force_init_mode()`	Checks and if necessary reconfigures the ADC mode setting in the ESP init data block.
 * `adc.read()`	Samples the ADC.
 * `adc.readvdd33()`	Reads the system voltage.
@@ -26,6 +30,8 @@ Following modules are aimed to implement **NodeMCU/Linux** mainly based on **Nod
 ## apa102
 ## bit
 **State: fully implemented**
+
+Notes:
 - Lua 5.1: using bitop module
 - Lua 5.3: it's included https://www.lua.org/manual/5.3/manual.html#3.4.2
 
@@ -33,6 +39,8 @@ Following modules are aimed to implement **NodeMCU/Linux** mainly based on **Nod
 ## bmp085
 ## coap
 ## cron
+
+Functions (Todo):
 * `cron.schedule()`	Creates a new schedule entry.
 * `cron.reset()`	Removes all scheduled entries.
 * `cron.entry:handler()`	Sets a new handler for entry.
@@ -49,13 +57,16 @@ Following modules are aimed to implement **NodeMCU/Linux** mainly based on **Nod
 
 ## gdbstub
 ## gpio
-State: partially implemented but entirely untested
+**State: partially implemented** but entirely untested
 - https://github.com/vsergeev/lua-periphery
 - https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
+
 ## hdc1080
 ## hmc5883l
 ## http
 **State: partial implemented** (only `http.get`)
+
+Notes:
 - partial Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/http.lua (depends on `net` module)
 ## hx711
 ## i2c
@@ -63,6 +74,8 @@ State: partially implemented but entirely untested
 ## l3g4200d
 ## math
 **Status: built-in**
+
+Notes:
 - ESP8266: not available
 - ESP32: experimentally available
 - Linux: built-in
@@ -71,11 +84,11 @@ State: partially implemented but entirely untested
 ## mdns
 ## mqtt
 ## net
-Using 
+Notes:
 - https://github.com/diegonehab/luasocket
 - https://github.com/ignacio/luanode
 
-implementing:
+Functions (Todo):
 * `net.createConnection()`	Creates a client.
 * `net.createServer()`	Creates a server.
 * `net.createUDPSocket()`	Creates an UDP socket.
@@ -107,6 +120,7 @@ implementing:
 ## node
 **State: partially implemented**, but untested 
 
+Functions (Todo):
 * `node.bootreason()`	Returns the boot reason and extended reset info.
 * `node.chipid()`	Returns the ESP chip ID.
 * `node.compile()`	Compiles a Lua text file into Lua bytecode, and saves it as .
@@ -139,10 +153,13 @@ implementing:
 ## rtctime
 **State: fully implemented**, but untested
 
+Notes:
 - Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/rtctime.lua
 ## si7021
 ## sigma delta
 ## sjson
+
+Notes:
 Either use https://github.com/rxi/json.lua or https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c
 
 ## sntp
@@ -152,11 +169,16 @@ Either use https://github.com/rxi/json.lua or https://github.com/nodemcu/nodemcu
 
 ## somfy
 ## spi
+Notes:
 - https://github.com/vsergeev/lua-periphery
 ## struct
 **State: built-in**
 
-Using https://github.com/iryont/lua-struct / **https://luarocks.org/modules/iryont/lua-struct**
+Notes:
+- Using https://github.com/iryont/lua-struct or
+- **https://luarocks.org/modules/iryont/lua-struct**
+
+Functions:
 - `struct.pack()`
 - `struct.unpack()`
 ## switec
@@ -166,6 +188,7 @@ Using https://github.com/iryont/lua-struct / **https://luarocks.org/modules/iryo
 ## tmr
 **State: only `tmr.now()` and `tmr.time()` implemented, new `tmr.uptime()` added**, all tmr.create():xyz not yet implemented
 
+Functions:
 * `tmr.alarm()`	This is a convenience function combining tmr.
 * `tmr.create()`	Creates a dynamic timer object.
 * `tmr.delay()`	Busyloops the processor for a specified number of microseconds.
@@ -187,12 +210,16 @@ Using https://github.com/iryont/lua-struct / **https://luarocks.org/modules/iryo
 ## u8g
 ## u8g2
 ## uart
+Notes:
 - https://github.com/vsergeev/lua-periphery
 ## ucg
 ## websocket
+Notes:
 - https://github.com/lipp/lua-websockets
 ## wifi
-Simplified `wifi` using ESP32 API:
+Functions:
+
+based on NodeMCU/ESP32 wifi API:
 * `wifi.getchannel()`	Gets the current WiFi channel.
 * `wifi.getmode()`	Gets WiFi operation mode.
 * `wifi.mode()`	Configures the WiFi mode to use.
