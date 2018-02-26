@@ -61,6 +61,12 @@ State: partial implemented (only `http.get`)
 ## i2c
 - https://github.com/vsergeev/lua-periphery
 ## l3g4200d
+## math
+Status: built-in
+- ESP8266: not available
+- ESP32: experimentally available
+- Linux: built-in
+
 ## mcp4725
 ## mdns
 ## mqtt
