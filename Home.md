@@ -162,8 +162,15 @@ Notes:
 ## sigma delta
 ## sjson
 
+**Status: partially implemented** 
+- `sjson.encode()` and sjson.decode()` done
+- missing: `sjson.encoder()` and `json.decoder()` 
+
 Notes:
-Either use https://github.com/rxi/json.lua or https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c
+Either use 
+- https://github.com/rxi/json.lua or 
+- https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c or
+- `lunajson`
 
 ## sntp
 * `sntp.sync()`	Attempts to obtain time synchronization.
