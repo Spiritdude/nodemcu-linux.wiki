@@ -172,7 +172,7 @@ Functions (bold=implemented):
 * **`node.info()`**	Returns NodeMCU version (major,minor,dev), chipid, flashid, flash size, flash mode, flash speed, architecture (**new**: 'esp8266', 'esp32', or 'linux')
 * **`node.input()`**	Submits a string to the Lua interpreter.
 * `node.output()`	Redirects the Lua interpreter output to a callback function.
-* **`node.restart()`**	Restarts the chip/device, NOTE: `nodemcu` must be run as `root` (e.g. via `sudo nodemcu`)
+* **`node.restart()`**	Restarts the chip/device, Hint: `nodemcu` must be run as `root` (e.g. via `sudo nodemcu`)
 * `node.restore()`	
 * `node.setcpufreq()`	Change the working CPU Frequency (for Allwinner H2/H3)
 * `node.sleep()`	Put NodeMCU in light sleep mode to reduce current consumption.
@@ -219,11 +219,9 @@ Functions (bold=implemented):
 - **`sjson.decode()`**	Decode a JSON string to a Lua table.
 
 Notes:
-
-Either use 
-- https://github.com/rxi/json.lua or 
-- https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c or
-- `lunajson`
+- https://github.com/rxi/json.lua 
+- https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c 
+- `lunajson` (currently used)
 
 ## sntp
 * `sntp.sync()`	Attempts to obtain time synchronization.
