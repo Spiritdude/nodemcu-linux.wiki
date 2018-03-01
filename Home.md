@@ -161,7 +161,7 @@ Functions (bold=implemented):
 * `node.flashid()`	Returns the flash chip ID.
 * `node.flashsize()`	Returns the flash chip size in bytes.
 * **`node.heap()`**	Returns the current available heap size in bytes.
-* **`node.info()`**	Returns NodeMCU version, chipid, flashid, flash size, flash mode, flash speed, architecture (**new**: 'esp8266', 'esp32', or 'linux')
+* **`node.info()`**	Returns NodeMCU version (major,minor,dev), chipid, flashid, flash size, flash mode, flash speed, architecture (**new**: 'esp8266', 'esp32', or 'linux')
 * **`node.input()`**	Submits a string to the Lua interpreter.
 * `node.output()`	Redirects the Lua interpreter output to a callback function.
 * **`node.restart()`**	Restarts the chip/device, NOTE: `nodemcu` must be run as `root` (e.g. via `sudo nodemcu`)
