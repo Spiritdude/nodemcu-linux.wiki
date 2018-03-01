@@ -219,6 +219,7 @@ Functions (bold=implemented):
 - **`sjson.decode()`**	Decode a JSON string to a Lua table.
 
 Notes:
+
 Either use 
 - https://github.com/rxi/json.lua or 
 - https://github.com/nodemcu/nodemcu-firmware/blob/master/app/modules/sjson.c or
