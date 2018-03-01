@@ -253,7 +253,7 @@ Notes:
 Functions (bold=implemented):
 * **`tmr.now()`**	Returns the system counter, which counts in microseconds.
 * **`tmr.time()`**	Returns the system uptime, in seconds (integer)
-* **`tmr.uptime()`   (**new**) Returns the system uptime in seconds with microsecond precision (float)
+* **`tmr.uptime()`**   (**new**) Returns the system uptime in seconds with microsecond precision (float)
 * `tmr.alarm()`	This is a convenience function combining tmr.
 * `tmr.create()`	Creates a dynamic timer object.
 * `tmr.delay()`	Busyloops the processor for a specified number of microseconds.
