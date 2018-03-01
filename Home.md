@@ -19,7 +19,7 @@ Following modules are aimed to implement **NodeMCU/Linux** mainly based on **Nod
 
 ## adc
 
-Functions (Todo):
+Functions (bold=implemented):
 * `adc.force_init_mode()`	Checks and if necessary reconfigures the ADC mode setting in the ESP init data block.
 * `adc.read()`	Samples the ADC.
 * `adc.readvdd33()`	Reads the system voltage.
@@ -40,7 +40,7 @@ Notes:
 ## coap
 ## cron
 
-Functions (Todo):
+Functions (bold=implemented):
 * `cron.schedule()`	Creates a new schedule entry.
 * `cron.reset()`	Removes all scheduled entries.
 * `cron.entry:handler()`	Sets a new handler for entry.
@@ -58,8 +58,17 @@ Functions (Todo):
 ## gdbstub
 ## gpio
 **State: partially implemented** but entirely untested
+
+Notes:
 - https://github.com/vsergeev/lua-periphery
 - https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
+
+Functions (bold=implemented):
+- **`gpio.mode()`**	Initialize pin to GPIO mode, set the pin in/out direction, and optional internal weak pull-up.
+- **`gpio.read()`**	Read digital GPIO pin value.
+- `gpio.serout()`	Serialize output based on a sequence of delay-times in µs.
+- `gpio.trig()`	Establish or clear a callback function to run on interrupt for a pin.
+- **`gpio.write()`**	Set digital GPIO pin value.
 
 ## hdc1080
 ## hmc5883l
@@ -91,7 +100,7 @@ Notes:
 - https://github.com/diegonehab/luasocket
 - https://github.com/ignacio/luanode
 
-Functions (Todo):
+Functions (bold=implemented):
 * `net.createConnection()`	Creates a client.
 * `net.createServer()`	Creates a server.
 * `net.createUDPSocket()`	Creates an UDP socket.
@@ -123,24 +132,24 @@ Functions (Todo):
 ## node
 **State: partially implemented**, but untested 
 
-Functions (Todo):
-* `node.bootreason()`	Returns the boot reason and extended reset info.
-* `node.chipid()`	Returns the ESP chip ID.
-* `node.compile()`	Compiles a Lua text file into Lua bytecode, and saves it as .
+Functions (bold=implemented):
+* **`node.bootreason()`**	Returns the boot reason and extended reset info.
+* **`node.chipid()`**	Returns the ESP chip ID.
+* **`node.compile()`**	Compiles a Lua text file into Lua bytecode, and saves it as .
 * `node.dsleep()`	Enters deep sleep mode, wakes up when timed out.
 * `node.flashid()`	Returns the flash chip ID.
 * `node.flashsize()`	Returns the flash chip size in bytes.
-* `node.heap()`	Returns the current available heap size in bytes.
-* `node.info()`	Returns NodeMCU version, chipid, flashid, flash size, flash mode, flash speed.
-* `node.input()`	Submits a string to the Lua interpreter.
+* **`node.heap()`**	Returns the current available heap size in bytes.
+* **`node.info()`**	Returns NodeMCU version, chipid, flashid, flash size, flash mode, flash speed, architecture (**new**: 'esp8266', 'esp32', or 'linux')
+* **`node.input()`**	Submits a string to the Lua interpreter.
 * `node.output()`	Redirects the Lua interpreter output to a callback function.
-* `node.restart()`	Restarts the chip/device
+* **`node.restart()`**	Restarts the chip/device, NOTE: `nodemcu` must be run as `root` (e.g. via `sudo nodemcu`)
 * `node.restore()`	
 * `node.setcpufreq()`	Change the working CPU Frequency (for Allwinner H2/H3)
 * `node.sleep()`	Put NodeMCU in light sleep mode to reduce current consumption.
 * `node.stripdebug()`	Controls the amount of debug information kept during node.
 * `node.osprint()`	Controls whether the debugging output from the SDK is printed.
-* `node.random()`	This behaves like math.
+* **`node.random()`**	This behaves like math.
 * `node.egc.setmode()`	Sets the Emergency Garbage Collector mode.
 * `node.task.post()`	Enable a Lua callback or task to post another task request.
 
@@ -154,7 +163,14 @@ Functions (Todo):
 ## rtcfifo
 ## rtcmem
 ## rtctime
-**State: fully implemented**, but untested
+**State: partially implemented**, but untested
+
+Functions (bold=implemented):
+- `rtctime.dsleep()`	Puts the ESP8266 into deep sleep mode, like node.
+- `rtctime.dsleep_aligned()`	For applications where it is necessary to take samples with high regularity, this function is useful.
+- **`rtctime.epoch2cal()`**	Converts a Unix timestamp to calendar format.
+- **`rtctime.get()`**	Returns the current time.
+- **`rtctime.set()`**	Sets the rtctime to a given timestamp in the Unix epoch (i.
 
 Notes:
 - Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/rtctime.lua
@@ -163,8 +179,15 @@ Notes:
 ## sjson
 
 **Status: partially implemented** 
-- `sjson.encode()` and sjson.decode()` done
-- missing: `sjson.encoder()` and `json.decoder()` 
+
+Functions (bold=implemented):
+- `sjson.encoder()`	This creates an encoder object that can convert a LUA object into a JSON encoded string.
+- `sjson.encoder:read()`	This gets a chunk of JSON encoded data.
+- **`sjson.encode()`**	Encode a Lua table to a JSON string.
+- `sjson.decoder()`	This makes a decoder object that can parse a JSON encoded string into a lua object.
+- `sjson.decoder:write()`	This provides more data to be parsed into the lua object.
+- `sjson.decoder:result()`	This gets the decoded lua object, or raises an error if the decode is not yet complete.
+- **`sjson.decode()`**	Decode a JSON string to a Lua table.
 
 Notes:
 Either use 
@@ -184,13 +207,14 @@ Notes:
 ## struct
 **State: built-in**
 
+Functions (bold=implemented):
+- **`struct.pack()`**
+- **`struct.unpack()`**
+
 Notes:
 - Using https://github.com/iryont/lua-struct or
 - **https://luarocks.org/modules/iryont/lua-struct**
 
-Functions:
-- `struct.pack()`
-- `struct.unpack()`
 ## switec
 ## tcs34725
 ## tls
@@ -198,12 +222,14 @@ Functions:
 ## tmr
 **State: only `tmr.now()` and `tmr.time()` implemented, new `tmr.uptime()` added**, all tmr.create():xyz not yet implemented
 
-Functions:
+Functions (bold=implemented):
+* **`tmr.now()`**	Returns the system counter, which counts in microseconds.
+* **`tmr.time()`**	Returns the system uptime, in seconds (integer)
+* **`tmr.uptime()`   (**new**) Returns the system uptime in seconds with microsecond precision (float)
 * `tmr.alarm()`	This is a convenience function combining tmr.
 * `tmr.create()`	Creates a dynamic timer object.
 * `tmr.delay()`	Busyloops the processor for a specified number of microseconds.
 * `tmr.interval()`	Changes a registered timer's expiry interval.
-* `tmr.now()`	Returns the system counter, which counts in microseconds.
 * `tmr.register()`	Configures a timer and registers the callback function to call on expiry.
 * `tmr.resume()`	Resume an individual timer.
 * `tmr.resume_all()`	Resume all timers.
@@ -213,7 +239,6 @@ Functions:
 * `tmr.stop()`	Stops a running timer, but does not unregister it.
 * `tmr.suspend()`	Suspend an armed timer.
 * `tmr.suspend_all()`	Suspend all currently armed timers.
-* `tmr.time()`	Returns the system uptime, in seconds.
 * `tmr.unregister()`	Stops the timer (if running) and unregisters the associated callback.
 * `tmr.wdclr()`	Feed the system watchdog.
 ## tsl2561
