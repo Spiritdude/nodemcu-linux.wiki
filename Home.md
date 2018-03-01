@@ -94,10 +94,18 @@ Notes:
 ## hdc1080
 ## hmc5883l
 ## http
-**State: partial implemented** (only `http.get`)
+**State: partial implemented** but not functional (requires `net` module to work)
+
+Functions (bold=implemented):
+- `http.delete()`	Executes a HTTP DELETE request.
+- **`http.get()`**	Executes a HTTP GET request.
+- `http.post()`	Executes a HTTP POST request.
+- `http.put()`	Executes a HTTP PUT request.
+- `http.request()`	Execute a custom HTTP request for any HTTP method.
 
 Notes:
 - partial Lua implementation exists at https://github.com/Spiritdude/nodemcu-shell/blob/master/lib/http.lua (depends on `net` module)
+
 ## hx711
 ## i2c
 **State: basic incomplete and untested skeleton**
