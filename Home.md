@@ -158,8 +158,8 @@ Functions (bold=implemented):
 * **`node.chipid()`**	Returns the ESP chip ID.
 * **`node.compile()`**	Compiles a Lua text file into Lua bytecode, and saves it as .
 * `node.dsleep()`	Enters deep sleep mode, wakes up when timed out.
-* `node.flashid()`	Returns the flash chip ID.
-* `node.flashsize()`	Returns the flash chip size in bytes.
+* **`node.flashid()`**	Returns the flash chip ID.
+* **`node.flashsize()`**	Returns the flash chip size in bytes.
 * **`node.heap()`**	Returns the current available heap size in bytes.
 * **`node.info()`**	Returns NodeMCU version (major,minor,dev), chipid, flashid, flash size, flash mode, flash speed, architecture (**new**: 'esp8266', 'esp32', or 'linux')
 * **`node.input()`**	Submits a string to the Lua interpreter.
