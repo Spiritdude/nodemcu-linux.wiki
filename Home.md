@@ -55,13 +55,30 @@ Functions (bold=implemented):
 ## file
 **State: most functionality implemented** with `io` module, vastly untested
 
+Functions (bold=implemented):
+- **`file.chdir()**`	Change current directory (and drive).
+- **`file.exists()**`	Determines whether the specified file exists.
+- `file.format()`	Format the file system.
+- `file.fscfg()`	Returns the flash address and physical size of the file system area, in bytes.
+- `file.fsinfo()`	Return size information for the file system.
+- **`file.list()`**	Lists all files in the file system.
+- `file.mount()`	Mounts a FatFs volume on SD card.
+- `file.on()`	Registers callback functions.
+- **`file.open()`**	Opens a file for access, potentially creating it (for write modes).
+- **`file.remove()`**	Remove a file from the file system.
+- **`file.rename()`**	Renames a file.
+- **`file.stat()`**	Get attribtues of a file or directory in a table.
+- **`file.close(), file.obj:close()`**	Closes the open file, if any.
+- **`file.flush(), file.obj:flush()`**	Flushes any pending writes to the file system, ensuring no data is lost on a restart.
+- **`file.read(), file.obj:read()`**	Read content from the open file.
+- **`file.readline(), file.obj:readline()`**	Read the next line from the open file.
+- **`file.seek(), file.obj:seek()`**	Sets and gets the file position, measured from the beginning of the file, to the position given by offset plus a base specified by the string whence.
+- **`file.write(), file.obj:write()`**	Write a string to the open file.
+- **`file.writeline(), file.obj:writeline()`**	Write a string to the open file and append '\n' at the end.
+
 ## gdbstub
 ## gpio
 **State: partially implemented** but entirely untested
-
-Notes:
-- https://github.com/vsergeev/lua-periphery
-- https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
 
 Functions (bold=implemented):
 - **`gpio.mode()`**	Initialize pin to GPIO mode, set the pin in/out direction, and optional internal weak pull-up.
@@ -69,6 +86,10 @@ Functions (bold=implemented):
 - `gpio.serout()`	Serialize output based on a sequence of delay-times in µs.
 - `gpio.trig()`	Establish or clear a callback function to run on interrupt for a pin.
 - **`gpio.write()`**	Set digital GPIO pin value.
+
+Notes:
+- https://github.com/vsergeev/lua-periphery
+- https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
 
 ## hdc1080
 ## hmc5883l
