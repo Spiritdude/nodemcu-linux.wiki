@@ -59,8 +59,8 @@ Functions (bold=implemented):
 - **`file.chdir()`**	Change current directory (and drive).
 - **`file.exists()`**	Determines whether the specified file exists.
 - `file.format()`	Format the file system.
-- `file.fscfg()`	Returns the flash address and physical size of the file system area, in bytes.
-- `file.fsinfo()`	Return size information for the file system.
+- **`file.fscfg()`**	Returns the flash address and physical size of the file system area, in bytes.
+- **`file.fsinfo()`**	Return size information for the file system.
 - **`file.list()`**	Lists all files in the file system.
 - `file.mount()`	Mounts a FatFs volume on SD card.
 - `file.on()`	Registers callback functions.
