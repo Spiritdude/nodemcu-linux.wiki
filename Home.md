@@ -273,7 +273,7 @@ Notes:
 Notes:
 - https://github.com/lipp/lua-websockets
 ## wifi
-Functions:
+Functions (bold=implemented):
 
 based on NodeMCU/ESP32 wifi API:
 * `wifi.getchannel()`	Gets the current WiFi channel.
