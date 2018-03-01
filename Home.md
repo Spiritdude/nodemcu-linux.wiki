@@ -1,4 +1,4 @@
-# NodeMCU/Linux Wiki
+# Introduction
 
 **NodeMCU/Linux** aims to target following hardware running a Debian-based Linux:
 - **Raspberry series** (like Raspberry Pi 3, Raspberry Pi Zero) running Raspbian
