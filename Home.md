@@ -15,7 +15,7 @@ detailed list of supported devices will be published as soon `gpio` and `i2c` mo
 - ...
 
 # Modules
-Following modules are aimed to implement **NodeMCU/Linux** mainly based on **NodeMCU/ESP8266 module API**:
+Following modules are aimed to implement **NodeMCU/Linux** mainly based on the **NodeMCU/ESP8266 API** and partially on **NodeMCU/ESP32 API**:
 
 ## adc
 
