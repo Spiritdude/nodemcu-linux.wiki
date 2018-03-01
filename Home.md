@@ -187,7 +187,7 @@ Functions (bold=implemented):
 **State: partially implemented**, but untested
 
 Functions (bold=implemented):
-- `rtctime.dsleep()`	Puts the ESP8266 into deep sleep mode, like node.
+- `rtctime.dsleep()`	Puts the device into deep sleep mode, like node.
 - `rtctime.dsleep_aligned()`	For applications where it is necessary to take samples with high regularity, this function is useful.
 - **`rtctime.epoch2cal()`**	Converts a Unix timestamp to calendar format.
 - **`rtctime.get()`**	Returns the current time.
