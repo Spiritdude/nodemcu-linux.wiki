@@ -56,8 +56,8 @@ Functions (bold=implemented):
 **State: most functionality implemented** with `io` module, vastly untested
 
 Functions (bold=implemented):
-- **`file.chdir()**`	Change current directory (and drive).
-- **`file.exists()**`	Determines whether the specified file exists.
+- **`file.chdir()`**	Change current directory (and drive).
+- **`file.exists()`**	Determines whether the specified file exists.
 - `file.format()`	Format the file system.
 - `file.fscfg()`	Returns the flash address and physical size of the file system area, in bytes.
 - `file.fsinfo()`	Return size information for the file system.
