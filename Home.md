@@ -1,7 +1,7 @@
 # Introduction
 
 **NodeMCU/Linux** aims to target following hardware running a Debian-based Linux:
-- **Raspberry series** (like Raspberry Pi 3, Raspberry Pi Zero) running Raspbian
+- **Raspberry Pi series** (like Raspberry Pi 3, Raspberry Pi Zero) running Raspbian
 - **Orange Pi series** (like Orange Pi Zero, Orange Pi Lite, etc) running Armbian
 - **NanoPi series** (like NanoPi Neo, etc) running Armbian
 
