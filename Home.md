@@ -174,7 +174,7 @@ Functions (bold=implemented):
 * `node.output()`	Redirects the Lua interpreter output to a callback function.
 * **`node.restart()`**	Restarts the chip/device, Hint: `nodemcu` must be run as `root` (e.g. via `sudo nodemcu`)
 * `node.restore()`	
-* `node.setcpufreq()`	Change the working CPU Frequency (for Allwinner H2/H3)
+* **`node.setcpufreq()`**	Change the working CPU Frequency [MHz], loose setting (e.g. choosing next possible valid frequency out of a table)
 * `node.sleep()`	Put NodeMCU in light sleep mode to reduce current consumption.
 * `node.stripdebug()`	Controls the amount of debug information kept during node.
 * `node.osprint()`	Controls whether the debugging output from the SDK is printed.
