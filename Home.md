@@ -256,7 +256,7 @@ Functions (bold=implemented):
 * **`tmr.uptime()`**   (**new**) Returns the system uptime in seconds with microsecond precision (float)
 * `tmr.alarm()`	This is a convenience function combining tmr.
 * `tmr.create()`	Creates a dynamic timer object.
-* `tmr.delay()`	Busyloops the processor for a specified number of microseconds.
+* ~~~`tmr.delay()`	Busyloops the processor for a specified number of microseconds.~~~
 * `tmr.interval()`	Changes a registered timer's expiry interval.
 * `tmr.register()`	Configures a timer and registers the callback function to call on expiry.
 * `tmr.resume()`	Resume an individual timer.
