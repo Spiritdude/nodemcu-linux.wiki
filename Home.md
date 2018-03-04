@@ -248,7 +248,7 @@ Notes:
 ## tls
 ## tm1829
 ## tmr
-**State: most functionality implement**, yet not functional due lack of an task scheduler handling the timers
+**State: most functionality implement**, yet not functional due lack of a task scheduler handling the timers
 
 Functions (bold=implemented):
 * **`tmr.now()`**	Returns the system counter, which counts in microseconds.
