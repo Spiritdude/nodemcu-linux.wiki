@@ -248,27 +248,28 @@ Notes:
 ## tls
 ## tm1829
 ## tmr
-**State: only `tmr.now()` and `tmr.time()` implemented, new `tmr.uptime()` added**, all tmr.create():xyz not yet implemented
+**State: most functionality implement**, yet not functional due lack of an task scheduler handling the timers
 
 Functions (bold=implemented):
 * **`tmr.now()`**	Returns the system counter, which counts in microseconds.
 * **`tmr.time()`**	Returns the system uptime, in seconds (integer)
 * **`tmr.uptime()`**   (**new**) Returns the system uptime in seconds with microsecond precision (float)
-* `tmr.alarm()`	This is a convenience function combining tmr.
-* `tmr.create()`	Creates a dynamic timer object.
 * ~~~`tmr.delay()`	Busyloops the processor for a specified number of microseconds.~~~
-* `tmr.interval()`	Changes a registered timer's expiry interval.
-* `tmr.register()`	Configures a timer and registers the callback function to call on expiry.
-* `tmr.resume()`	Resume an individual timer.
-* `tmr.resume_all()`	Resume all timers.
+* **`tmr.create()`**	Creates a dynamic timer object.
+  * **`tmr:alarm()`**	This is a convenience function combining tmr.
+  * **`tmr:interval()`**	Changes a registered timer's expiry interval.
+  * **`tmr:register()`**	Configures a timer and registers the callback function to call on expiry.
+  * **`tmr:resume()`**	Resume an individual timer.
+  * **`tmr:start()`**	Starts or restarts a previously configured timer.
+  * **`tmr:state()`**	Checks the state of a timer.
+  * **`tmr:stop()`**	Stops a running timer, but does not unregister it.
+  * **`tmr:suspend()`**	Suspend an armed timer.
+  * **`tmr:unregister()`**	Stops the timer (if running) and unregisters the associated callback.
+* **`tmr.resume_all()`**	Resume all timers.
+* **`tmr.suspend_all()`**	Suspend all currently armed timers.
 * `tmr.softwd()`	Provides a simple software watchdog, which needs to be re-armed or disabled before it expires, or the system will be restarted.
-* `tmr.start()`	Starts or restarts a previously configured timer.
-* `tmr.state()`	Checks the state of a timer.
-* `tmr.stop()`	Stops a running timer, but does not unregister it.
-* `tmr.suspend()`	Suspend an armed timer.
-* `tmr.suspend_all()`	Suspend all currently armed timers.
-* `tmr.unregister()`	Stops the timer (if running) and unregisters the associated callback.
 * `tmr.wdclr()`	Feed the system watchdog.
+
 ## tsl2561
 ## u8g
 ## u8g2
