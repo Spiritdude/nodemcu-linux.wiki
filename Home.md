@@ -11,7 +11,7 @@ detailed list of supported devices will be published as soon `gpio` and `i2c` mo
 - majority of the modules are meant to be implemented with Lua itself and external modules via `luarocks`
 - if hardware-near implementation is needed:
   - Lua 5.1 and luaffifb module https://github.com/facebookarchive/luaffifb
-  - currently in use: **[LuaNode](https://github.com/ignacio/LuaNode) has async IO infrastructure** with `ffi` support
+  - **currently in use**: **[LuaNode](https://github.com/ignacio/LuaNode) has async IO infrastructure** with `ffi` support
   - LuaJIT FFI: http://luajit.org/ext_ffi.html interfacing C functions and structures (parses string to extract `struct` information) NOTE: currently `luajit` is disregarded, but `lua5.1` is used
 - ...
 
