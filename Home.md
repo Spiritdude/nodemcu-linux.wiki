@@ -147,6 +147,7 @@ Functions (bold=implemented):
   * `net.socket:unhold()`	Unblock TCP receiving data by revocation of a preceding hold().
 * **`net.createServer()`**	Creates a server.
   * **`net.server:close()`**	Closes the server.
+  * `net.server:getaddr()`	Returns server local address/port.
   * **`net.server:listen()`**	Listen on port from IP address.
     * `net.socket:dns()`	Provides DNS resolution for a hostname.
     * `net.socket:getpeer()`	Retrieve port and ip of remote peer.
@@ -159,7 +160,6 @@ Functions (bold=implemented):
     * **`net.socket:send()`**	Sends data to remote peer.
     * `net.socket:ttl()`	Changes or retrieves Time-To-Live value on socket.
     * `net.socket:unhold()`	Unblock TCP receiving data by revocation of a preceding hold().
-  * `net.server:getaddr()`	Returns server local address/port.
 * `net.createUDPSocket()`	Creates an UDP socket.
 * `net.multicastJoin()`	Join multicast group.
 * `net.multicastLeave()`	Leave multicast group.
