@@ -293,6 +293,7 @@ u8g(2) is a pretty self-contained library except it asks for a I2C communication
 - either implement it per board/chipset (cumbersome) or
 - call Lua layer i2c abstraction and be hardware independent
 - utilize https://github.com/prpplague/Userspace-Arduino
+- utilize https://github.com/me-no-dev/RasPiArduino
 
 ## uart
 Notes:
