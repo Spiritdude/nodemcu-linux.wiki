@@ -118,7 +118,7 @@ Notes:
 **Status: built-in**
 
 Notes:
-- ESP8266: not available
+- ESP8266: not available (yet)
 - ESP32: experimentally available
 - Linux: built-in
 
