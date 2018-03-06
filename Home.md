@@ -287,8 +287,12 @@ Functions (bold=implemented):
 * `tmr.wdclr()`	Feed the system watchdog.
 
 ## tsl2561
-## u8g
-## u8g2
+## u8g / u8g2
+
+u8g(2) is a pretty self-contained library except it asks for a I2C communication interface:
+- either implement it per board/chipset (cumbersome) or
+- call Lua layer i2c abstraction and be hardware independent
+
 ## uart
 Notes:
 - https://github.com/vsergeev/lua-periphery
