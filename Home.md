@@ -91,6 +91,7 @@ Functions (bold=implemented):
 Notes:
 - https://github.com/vsergeev/lua-periphery
 - https://github.com/Tieske/rpi-gpio assumes Raspberry Pi 
+- https://github.com/bitbank2/ArmbianIO Armbian (NanoPi, Orange Pi, but not Raspberry Pi)
 
 ## hdc1080
 ## hmc5883l
